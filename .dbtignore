@@ -1,0 +1,8 @@
+# .dbtignore
+
+
+# ignore all .py files
+**.py
+
+# ignore all .py files with "codegen" in the filename
+*codegen*.py
